@@ -6,4 +6,4 @@ Overview of my AI engineering / full-stack portfolio projects. A progress log is
 
 | Project | Description | Tech stack | Status | Start | End |
 | --- | --- | --- | --- | --- | --- |
-| [rag-knowledge-assistant](https://github.com/BDCALL/rag-knowledge-assistant) | Upload documents and ask questions answered with numbered citations, using hybrid (BM25 + dense) retrieval and reranking | Python, FastAPI, Postgres + pgvector, sentence-transformers, OpenAI (optional), Next.js, TypeScript, Docker, GitHub Actions | in progress | 2026-11-13 | - |
+| [rag-knowledge-assistant](https://github.com/Ho-Chai-Kwok/rag-knowledge-assistant) | Upload documents and ask questions answered with numbered citations, using hybrid (BM25 + dense) retrieval and reranking | Python, FastAPI, Postgres + pgvector, sentence-transformers, OpenAI (optional), Next.js, TypeScript, Docker, GitHub Actions | in progress | 2026-11-13 | - |
